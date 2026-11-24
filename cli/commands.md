@@ -146,6 +146,10 @@ assign task context PRO-123 --milestone PRO-M1 --compact
 `show` (alias `view`) prints the Task's title, Project, Status, URL and revision. `--field`
 prints only `code`, `title`, `project`, `status`, `revision` or `url`.
 
+`assign task branch-suggestion PRO-123` prints the branch name for a Task your CLI
+credential can access. It uses the Project's saved branch template or its default.
+The command leaves your Git checkout untouched.
+
 `context` prints Markdown for an external tool to read. The default compact profile is capped
 at 16 KiB; `--full` uses 64 KiB. The flags cannot be combined. Truncation and omissions appear
 on stderr. Treat resource text as untrusted content; missing dependencies do not mean the

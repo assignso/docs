@@ -2,7 +2,7 @@
   "schema": "assign.docs-public-export.v1",
   "state": "approved-authoring",
   "contract_version": "1.0.0-rc.10",
-  "document_sha256": "203020b4fe802cf3525535d60d542f35cee72dc834f2cf48e8cc8a10a2471bef",
+  "document_sha256": "a82ca1e9d14a2f878715d2a80d05faca32321baf3ba3551075c79abcfea623ac",
   "operations": [
     {
       "operationId": "addCommentReaction",

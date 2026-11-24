@@ -183,6 +183,14 @@ published and its current body references that attachment. Historical links alon
 access. Unpublishing or archiving prevents new download links; an already issued storage link may
 remain usable until it expires.
 
+### Typed attachment metadata <Badge type="warning" text="Upcoming" />
+
+To distinguish files from URLs, send `Accept: application/vnd.assign.attachment.v2+json`
+when [reading metadata](./reference/operations/getattachment) or listing a parent resource's
+attachments. The typed response includes `kind: file` or `kind: url`. Keep the same
+`Accept` header when reusing an ETag or advancing a list cursor. Use `application/json`
+for the existing response shape. Download grants apply to files.
+
 ## Safety
 
 - Assign inspects stored bytes and rejects executable, script, HTML and XHTML content, whatever
