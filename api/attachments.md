@@ -183,6 +183,18 @@ published and its current body references that attachment. Historical links alon
 access. Unpublishing or archiving prevents new download links; an already issued storage link may
 remain usable until it expires.
 
+## Read File and URL metadata <Badge type="warning" text="Awaiting deployment" />
+
+To select typed metadata on the attachment GET or the Task, Project, Project Task roll-up, and
+Document attachment lists, send `Accept: application/vnd.assign.attachment.v2+json, application/json;q=0.9`.
+Check the response media type before decoding. The typed response adds `kind` with the current
+values `file` and `url`. Use the saved `url` for a URL attachment. Temporary object access applies
+only to Files. Display an unavailable item if you encounter an unfamiliar kind.
+
+The default `application/json` response keeps the original schema. In that response, a nonempty
+`url` identifies a URL attachment. Keep the selected representation throughout a paginated
+read. Obtain the exact attachment's legacy JSON ETag for a conditional delete.
+
 ## Safety
 
 - Assign inspects stored bytes and rejects executable, script, HTML and XHTML content, whatever

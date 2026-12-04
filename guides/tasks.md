@@ -8,6 +8,13 @@ A Task page has a narrow, focused layout. The first line shows the Task **code**
 code when you select it. Next to it are the participants, **Follow** and **Task actions**. The
 title, properties, description, attachments, relations and Comments follow.
 
+## Search on mobile <Badge type="warning" text="Upcoming" />
+
+Tap **Search** in the toolbar or Workspace sidebar. The search field opens above the keyboard.
+You can choose **Tasks** or **Projects** to narrow the results before typing a title or code.
+Matches appear as you type.
+Tap the keyboard’s Search key to hide the keyboard and keep the results, or tap **Cancel** to return.
+
 ## Properties
 
 **Project**, **Status** and **Assignee** are always shown. Priority, Milestone, Due date and Labels
@@ -23,6 +30,16 @@ them. If a change is rejected, Assign restores the value and tells you why.
 
 Choose **Manage label colors** in a Task's label picker to open its Project's Task labels settings.
 During Task creation, this link follows the Project you select.
+
+### Task list shortcuts on mobile <Badge type="warning" text="Upcoming" />
+
+Tap a Task to open it. Touch and hold a Task to see its available actions. In a left-to-right
+layout, swipe left to reveal **Done** or swipe right to reveal **Due date** and **Assign**.
+Swipe directions reverse in right-to-left layouts.
+
+Tap an action to open a drawer over the list. In **Assign**, search by name or username,
+or browse the people listed with their avatars. Project members appear first when available.
+Choose **Unassigned** to clear the assignee.
 
 ## Description
 

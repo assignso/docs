@@ -138,19 +138,23 @@ membership when needed. This CLI does not provide relation writes or Milestone s
 
 ### Multiple workers
 
-The current CLI does not provide an atomic Todo-only claim or automatically isolate worker
-environments. `task start` requires a revision, moves the Task to In Progress and assigns it
-to your Actor. It can also reassign an already active Task, so refreshing a revision and
-retrying `start` after a conflict can take work from another worker.
+Assign a different Todo Task to each worker through one dispatcher before either
+worker calls [`start`](./commands#task-workflow). Give each worker a separate Git
+worktree and branch, mutable state directory, and service ports. Manage
+environment setup and any pull request through your runner or Git tools.
 
-Keep In Progress Tasks out of new-work selection. On a conflict, inspect the Task and choose
-different work; never treat the conflict as permission to take over. Comments can identify
-a worker and record progress, but they do not lock a Task. Workers using the same account
-share the same Actor identity.
+Have each worker read its Task's revision before starting it. If the Task is
+already In Progress or the revision conflicts, inspect the Task and pick other
+work through the dispatcher. Refreshing a revision and retrying `start` can
+reassign an active Task. Task comments can record progress. Coordinate
+exclusivity in the dispatcher, even when both workers sign in to the same
+account.
 
-Your external runner must manage separate worktrees, branches and environment setup. The
-CLI does not currently automate that setup or PR creation. Interrupted work stays In
-Progress until you explicitly reconcile its state; do not assume it is abandoned.
+After an interruption, check the Task and the original worktree before
+resuming. Confirm the first process has stopped and inspect any branch, push
+or pull request it left before repeating an operation. For a lost CLI response,
+use the [original retry inputs](#retries). Leave the Task In Progress while its
+state is uncertain.
 
 ### Complete only the verified Task
 

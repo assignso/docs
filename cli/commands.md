@@ -132,6 +132,10 @@ encoded as a numeric HTTP tag. A stale observation fails with exit code `5` inst
 a newer change. The optional
 `--idempotency-key` retains retry identity; see [Retries](./scripting#retries). The same actions are available as `assign task <action>`.
 
+For scripts that run in parallel, coordinate Task ownership before you call
+`start`. The command can reassign an active Task. See
+[Multiple workers](./scripting#multiple-workers) for the manual workflow.
+
 ### Start a Task on its Git branch <Badge type="warning" text="Upcoming" /> {#task-git-branch}
 
 Use `branch-suggestion` to read the branch name for a Task. To start the Task and

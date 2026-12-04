@@ -72,6 +72,14 @@ also available.
   when the source is valid, and invalid source stays readable. Pasting code-only content makes a code
   block, and pasting into a code block keeps the text literal.
 
+### Touch formatting <Badge type="warning" text="Awaiting deployment" />
+
+In a touch browser, tap in the editor, then tap **+** for blocks and
+references or **Aa** for text styles, headings, and lists. Select text to
+format it or choose a style before typing. Swipe the compact toolbar sideways
+for direct text styles, links, Clear formatting, and lists. The row also offers shortcuts for
+checklists, tables, files, and editing history where available.
+
 ## Images and files
 
 In an existing Document or Task description, choose **Image** or **File** from the `/` menu. Images

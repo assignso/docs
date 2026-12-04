@@ -202,7 +202,13 @@ Workspace owners and administrators configure **Workspace settings → Work mana
 
 ## Browse Projects on mobile <Badge type="warning" text="Upcoming" />
 
-Open a Project to see its Overview, then choose Tasks, Milestones or Documents.
+In Projects, each card shows the Project icon above its name, key and available
+details. Tap a card to open its Overview. Scroll the view tabs to choose
+Overview, Tasks, Milestones, Documents or Activity. Back from a view returns to
+the Projects list that opened it. The Overview actions menu includes
+**Project settings** and **Reload**. What you can edit depends on your Project
+permissions. **Project time report** appears on Overview when time tracking is enabled.
+
 Task and Document links open their detail pages. Select a Milestone to see its
 progress and member Tasks; progress reflects the whole Milestone, independently
 of the Tasks currently loaded.
