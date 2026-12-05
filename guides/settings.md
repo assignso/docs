@@ -35,6 +35,13 @@ On the Assign login screen, tap **Sign in with a passkey** and choose your
 saved Assign passkey. Follow your device’s prompt to confirm. If your passkey
 is unavailable, tap **Continue with email**.
 
+### Reset your password on mobile <Badge type="warning" text="Upcoming" />
+
+On the Assign login screen, tap **Forgot password?** and enter the email address for your Account.
+Open the latest email from Assign, choose and confirm a new password, and then log in again.
+If the link has expired, ask for a new one from the app. After creating an Account, use
+**Resend verification email** on the Check your email screen if you need a fresh verification link.
+
 ### Account deletion <Badge type="warning" text="Upcoming" />
 
 Security includes a deletion request with a seven-day cancellation window. The [account deletion guide](account-deletion.md) explains confirmation, ownership and checkout blockers, status recovery, cancellation and retained records.

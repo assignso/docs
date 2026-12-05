@@ -10,7 +10,7 @@ title, properties, description, attachments, relations and Comments follow.
 
 ## Search on mobile <Badge type="warning" text="Upcoming" />
 
-Tap **Search** in the toolbar or Workspace sidebar. The search field opens above the keyboard.
+Open the Workspace sidebar and tap **Search**. The search field opens above the keyboard.
 You can choose **Tasks** or **Projects** to narrow the results before typing a title or code.
 Matches appear as you type.
 Tap the keyboard’s Search key to hide the keyboard and keep the results, or tap **Cancel** to return.
