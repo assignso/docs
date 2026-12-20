@@ -1,14 +1,14 @@
 # Docs repository rules
 
-Apply the [workspace rules](../architecture/operations/workspace-agent-rules.md). This repository and its Git history are public.
+This repository and its Git history are public. Use only public references, including in authoring instructions. Keep owner mappings and review evidence outside this repository.
 
 ## Audience and boundary
 
 - Write for people using Assign and for public API consumers. Describe released behavior, plus
-  clearly badged upcoming behavior when the owning architecture record accepts it.
+  clearly badged upcoming behavior when approved for public preview.
 - Never add internal architecture, implementation reasoning, security analysis, capacity plans,
   incident notes, internal routes, fixture or test modes, credentials, customer data or
-  unreleased strategy. Those belong in the private `architecture/` repository.
+  unreleased strategy. Keep these details out of examples, links, downloads and metadata too.
 - Don't claim compatibility, conformance, security or performance properties without current
   evidence. Name only clients and platforms whose support has been verified.
 
@@ -17,13 +17,15 @@ Apply the [workspace rules](../architecture/operations/workspace-agent-rules.md)
 | Page | Source of truth | How to keep it current |
 | --- | --- | --- |
 | `api/endpoints.md`, `public/openapi.yaml` | `openapi-spec/openapi.yaml` | `npm run generate:api` (never edit by hand) |
-| `api/*.md` | `openapi-spec` + owning `architecture/` specification | Update in the same change as the contract |
-| `mcp/tools.md` catalog | `assign-core/internal/mcp` (registrations and `writeTool`) | Update tables; `npm run check:sources` |
-| `mcp/*.md` | `architecture/api/mcp.md` and the MCP roadmap | Update with every exposed MCP capability |
-| `cli/commands.md` | `assign-cli/internal/cli` (cobra commands, flags, aliases, exit codes) | Update tables; `npm run check:sources` |
+| `api/*.md` | Public OpenAPI and approved resource guides | Update in the same change as the contract |
+| `mcp/tools.md` catalog | Public tool schemas and capabilities | Update tables; `npm run check:sources` |
+| `mcp/*.md` | Published MCP capabilities and approved previews | Update with every exposed MCP capability |
+| `cli/commands.md` | Published CLI help and exit codes | Update tables; `npm run check:sources` |
 | `cli/*.md` | `assign-cli` README and release notes | Update with each CLI release |
 | `branding/*.md`, `public/branding/` | Canonical reviewed public projection in the branding source repository | Export only the admitted files; `npm run check:sources` checks the private pin; `npm test` verifies public digests without private sources |
-| `guides/*.md` | `assign-web` behavior and `architecture/frontend/` | Update with user-visible UI changes |
+| `guides/*.md` | Released Web behavior and approved previews | Update with user-visible UI changes |
+
+For each public product operation, use its exact operation ID, method, path and resource tag from the public OpenAPI document. Check the generated [endpoint index](api/endpoints.md) and link the operation reference from its guide. Reuse [shared conventions](api/conventions.md). Describe only operation-specific restrictions and recovery locally. Keep protocol guides separate from product SDK operations.
 
 ## Vocs maintenance
 

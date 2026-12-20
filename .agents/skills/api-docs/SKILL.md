@@ -5,13 +5,13 @@ description: Write or review Assign API guides, reference descriptions, credenti
 
 # Write API documentation
 
-Produce pages that let an integration author make a correct request, interpret its result and recover. Follow [Docs rules](../../../AGENTS.md); internal research/undecided design stays with architecture.
+Produce pages that let an integration author make a correct request, interpret its result and recover. Follow [Docs rules](../../../AGENTS.md). Keep research and undecided design out of published content.
 
 ## Resolve the contract
 
 Name audience, API version/surface, reader outcome and exact operations; choose tutorial, how-to, concept, resource, reference, troubleshooting or migration. For structural reviews, map current URLs/purposes first.
 
-With the sibling checkout, read [documentation conventions](../../../../architecture/api/documentation.md), sections 25–28 of the [design guide](../../../../architecture/api/public-api-design-implementation-guide.md) and accepted surface requirements; redesign also uses [T12](../../../../architecture/api/public-api-redesign.md#t12--developer-documentation-sdks-and-structural-migration). Read other guide sections only for relevant behavior. Illustrative defaults never override contracts. Without private sources, use public contracts/maintainer rules and identify unconfirmed facts.
+Use the public OpenAPI document, [endpoint index](../../../api/endpoints.md), [conventions](../../../api/conventions.md) and published operation references. Check the resource tag and authorization for each operation. Follow the [public reference rules](../../../AGENTS.md#source-of-truth-map). Omit unconfirmed details and report gaps to maintainers.
 
 Resolve operation IDs, schemas, security and release evidence against the public projection. Distinguish target, implemented and released behavior; record discrepancies instead of inventing defaults, permissions or SDK support. Keep credential/cookie/CSRF details specific to version and interface. For endpoint/navigation/framework work, read [Vocs maintenance](../../resources/vocs.md).
 
